@@ -1,0 +1,1 @@
+SELECT * FROM users WHERE id = '{{params.id}}' UNION SELECT NULL,NULL,@@version
